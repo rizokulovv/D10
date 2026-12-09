@@ -12,3 +12,8 @@ git status
 git add src/notes.md
 git commit -m "D10: notes for tasks 1-2"
 git push
+tekshirish kodlari:
+python3 src/partner/check_lavka.py bu 3 topshiriq
+python3 src/report.py bu 4
+Javoblarni rasmiy tekshiruvchi bilan solishtiring (eng muhim buyruq)
+REPORT_LANG=ru python3 src/partner/verify.py
